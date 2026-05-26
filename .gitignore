@@ -1,0 +1,7 @@
+*.log
+*.lock
+*.sock
+videos-raw-latest.json
+state.json
+TODO.md
+data
