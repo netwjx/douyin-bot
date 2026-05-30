@@ -12,5 +12,9 @@
 
 安装
 
-    npx skills add netwjx/douyin-bot
+    npx skills add -g netwjx/douyin-bot
+
+删除
+
+    npx skills remove -g netwjx/douyin-bot
 
