@@ -433,7 +433,7 @@ async function main() {
     console.log(columns);
     console.log(rows.join('\n'));
     console.log('');
-    console.log(`获取成功, 共${tsv.length} 条视频, 已记录到历史文件 ${tsvPath}`);
+    console.log(`获取最新视频成功, 共 ${tsv.length} 条`);
   });
   process.exit(0);
 }
